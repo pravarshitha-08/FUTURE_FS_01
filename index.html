@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M Pravarshitha | Web Developer Portfolio</title>
+<meta name="description" content="Portfolio of M Pravarshitha, a CSE (AIML) student in Hyderabad building responsive web apps with HTML, CSS, JavaScript and TypeScript.">
+<meta name="author" content="M Pravarshitha">
+<meta property="og:title" content="M Pravarshitha | Web Developer Portfolio">
+<meta property="og:description" content="Projects, skills and contact details of M Pravarshitha.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#home">Pravarshitha Mikkilineni</a>
+  <nav id="nav" aria-label="Main">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" class="icon" aria-label="Switch colour theme">&#9680;</button>
+  <button id="menu" class="icon menu" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="chip">Open to internship opportunities</p>
+    <h1>M Pravarshitha, aspiring full-stack web developer.</h1>
+    <p class="lead">Second-year B.Tech student in Computer Science (AI &amp; ML) at Vignan Institute of Technology and Science, Hyderabad. I build responsive web interfaces with HTML, CSS, JavaScript and TypeScript, and I am developing my skills across the full stack.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">View my projects</a>
+      <a class="btn" href="assets/resume.pdf" download>Download resume</a>
+    </div>
+    <ul class="facts">
+      <li><b>9.28</b> CGPA at VITS</li>
+      <li><b>Top 20</b> VHACK 2.0 national hackathon</li>
+      <li><b>3</b> projects on GitHub</li>
+    </ul>
+  </div>
+  <div class="hero-photo"><img src="assets/photo.jpg" alt="Portrait of M Pravarshitha" width="640" height="687"></div>
+</section>
+
+<section id="about" class="sec">
+  <h2>About me</h2>
+  <div class="two">
+    <div>
+      <p>I’m a Computer Science student specialising in Artificial Intelligence and Machine Learning. I started with the front end because I like seeing an idea turn into something people can click, and I’ve since built a music-player interface, a browser game and a farmer-to-consumer marketplace.</p>
+      <p>I’m now learning the full stack: React, Node.js and databases. I want to work on products where good design and solid code go together, and I’m looking for internships where I can learn from a real team.</p>
+      <p>Outside code, I serve as my class representative and coordinate between students and faculty.</p>
+    </div>
+    <ol class="timeline" aria-label="Education">
+      <li><span class="yr">2025 – 2029</span><b>B.Tech CSE (AIML)</b><span>Vignan Institute of Technology and Science, Hyderabad<br>CGPA 9.28</span></li>
+      <li><span class="yr">2023 – 2025</span><b>Intermediate (MPC)</b><span>SR Junior College, Hyderabad<br>98.8%</span></li>
+      <li><span class="yr">2023</span><b>SSC</b><span>Santhi Nikethan High School, Hyderabad<br>CGPA 9.8</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="skills" class="sec alt">
+  <h2>Skills and tech stack</h2>
+  <div class="grid3">
+    <article class="card"><h3>Languages</h3><ul class="tags"><li>Java</li><li>Python</li><li>C</li><li>JavaScript</li><li>SQL</li></ul></article>
+    <article class="card"><h3>Web</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li></ul></article>
+    <article class="card"><h3>Learning next</h3><ul class="tags"><li>React.js</li><li>Node.js</li><li>MongoDB</li></ul></article>
+  </div>
+</section>
+
+<section id="projects" class="sec">
+  <h2>Projects</h2>
+  <div class="projects">
+    <article class="card feature">
+      <div class="badge">Hackathon: Top 20 at VHACK 2.0</div>
+      <h3>Crop Link Agent</h3>
+      <ul class="tags"><li>TypeScript</li><li>Web platform</li></ul>
+      <p>A web platform that connects farmers directly with consumers. Removing middlemen lowers costs for buyers and raises profits for farmers.</p>
+      <p>Built with a team using AI tools, covering the login flow and core pages. It took us to the Top 20 at the VHACK 2.0 national hackathon.</p>
+      <a class="link" href="https://github.com/pravarshitha-08/crop-link-agent" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+    <article class="card">
+      <h3>Spotify Clone</h3>
+      <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+      <p>A responsive, Spotify-inspired music streaming interface with a navigation sidebar, music library, playlists, album sections and player controls.</p>
+      <a class="link" href="https://github.com/pravarshitha-08/SpotifyClone" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+    <article class="card">
+      <h3>Rock Paper Scissors</h3>
+      <ul class="tags"><li>JavaScript</li><li>DOM</li></ul>
+      <p>A browser game with random computer moves, score tracking, conditional game logic and dynamic DOM updates.</p>
+      <a class="link" href="https://github.com/pravarshitha-08/JS-RPS-Game" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section id="journey" class="sec alt">
+  <h2>Leadership and achievements</h2>
+  <div class="grid2">
+    <article class="card"><div class="badge">Feb 2026</div><h3>Top 20, VHACK 2.0</h3><p>Our team placed in the Top 20 at a national-level hackathon for performance and innovation.</p></article>
+    <article class="card"><div class="badge">2026 – present</div><h3>Class Representative</h3><p>Student-Faculty Coordinator. I pass academic updates between students and faculty and help organise class activities and events.</p></article>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <h2>Let’s work together</h2>
+  <div class="two">
+    <div>
+      <p>Have an internship, project or idea in mind? Send a message and I’ll reply as soon as I can.</p>
+      <ul class="contact-list">
+        <li><b>Email</b><a href="mailto:pravarshithamneni@gmail.com">pravarshithamneni@gmail.com</a></li>
+        <li><b>GitHub</b><a href="https://github.com/pravarshitha-08" target="_blank" rel="noopener">github.com/pravarshitha-08</a></li>
+        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/pravarshitha-mikkilineni" target="_blank" rel="noopener">pravarshitha-mikkilineni</a></li>
+      </ul>
+    </div>
+    <form id="form" class="card" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="51318380-19bf-4bc0-9ef8-7fa1f1e110d1">
+      <input type="hidden" name="subject" value="New message from your portfolio website">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Your email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>© <span id="yr"></span> M Pravarshitha.</footer>
+<script src="script.js"></script>
+</body>
+</html>
